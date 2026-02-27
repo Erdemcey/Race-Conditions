@@ -6,6 +6,7 @@
 
 ## 📋 Özet
 
+
 Bu laboratuvarında, **race condition** zafiyeti kullanarak bir e-ticaret platformasında sınır aşma güvenlik açığını (limit overrun) başarıyla istismar ettim. Yetersiz bakiye olmasına rağmen, bir indirim kuponunu birden fazla kez kullanarak düşük fiyatla ürün satın almayı başardım.
 
 ---
